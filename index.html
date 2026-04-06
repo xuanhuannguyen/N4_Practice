@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>N4 Web | Từ vựng và Ngữ pháp</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="topbar">
+        <div>
+          <p class="eyebrow">N4 Japanese Study</p>
+          <h1>Website học tiếng Nhật N4</h1>
+          <p class="subtitle">
+            Hiện tại tập trung hoàn chỉnh phần từ vựng và ngữ pháp, đồng thời giữ
+            sẵn khung cho mục Kanji để mở rộng sau.
+          </p>
+        </div>
+        <a class="logic-link" href="./LOGIC_TUVUNG_NGUPHAP.md" target="_blank" rel="noreferrer">
+          Xem logic triển khai
+        </a>
+      </header>
+
+      <nav class="module-nav" aria-label="Mục học">
+        <button type="button" class="module-pill active" data-module-target="vocab">
+          Từ vựng &amp; Ngữ pháp
+        </button>
+        <button type="button" class="module-pill" data-module-target="kanji">
+          Kanji
+        </button>
+      </nav>
+
+      <main class="layout">
+        <aside class="sidebar">
+          <div class="sidebar-card">
+            <h2>Mục học</h2>
+            <p id="module-summary">
+              15 bài học với từ vựng, ngữ pháp, flashcard và trắc nghiệm.
+            </p>
+          </div>
+
+          <div class="sidebar-card" id="lesson-panel">
+            <div class="panel-title-row">
+              <h2>Danh sách bài</h2>
+              <span id="lesson-count" class="small-badge"></span>
+            </div>
+            <div id="lesson-list" class="lesson-list" role="tablist" aria-label="Bài học"></div>
+          </div>
+
+          <div class="sidebar-card progress-card" id="progress-panel">
+            <h2>Tiến độ</h2>
+            <div id="global-progress"></div>
+          </div>
+        </aside>
+
+        <section class="content">
+          <section id="overview" class="overview-card"></section>
+
+          <div id="content-tabs" class="content-tabs" role="tablist" aria-label="Nội dung bài">
+            <button type="button" class="content-tab active" data-tab="vocabulary">
+              Học từ vựng
+            </button>
+            <button type="button" class="content-tab" data-tab="review">
+              Ôn tập
+            </button>
+            <button type="button" class="content-tab" data-tab="grammar">
+              Học ngữ pháp
+            </button>
+            <button type="button" class="content-tab" data-tab="reference">
+              Tổng hợp mở rộng
+            </button>
+          </div>
+
+          <div id="content-area" class="content-area"></div>
+        </section>
+      </main>
+    </div>
+
+    <script type="module" src="./app.mjs"></script>
+  </body>
+</html>
